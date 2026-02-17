@@ -1,4 +1,4 @@
-# 🎙️ Mayai Discord Voice Assistant
+# 🎙️ Openclaw Discord Voice Assistant
 
 **An autonomous, cloud-powered voice intelligence system for Discord.**
 
